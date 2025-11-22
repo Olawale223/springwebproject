@@ -1,15 +1,13 @@
 package com.olawale.ProductService.entity;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 import lombok.Generated;
 
 @Entity
 @Table(name = "PRODUCT_LIBRARY")
 public class Product {
     @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "COL_PRODUCT_ID", unique = true)
     private Long productId;
 

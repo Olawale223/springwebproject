@@ -14,8 +14,6 @@ public class ProductController {
     @Autowired
     private ProductService productService;
 
-    public ProductController() {
-    }
 
     @GetMapping
     public List<Product> getAllBooks() {
